@@ -1,2 +1,2 @@
-# Shell
+# Ashish Shell Script
 Schell Scripts
